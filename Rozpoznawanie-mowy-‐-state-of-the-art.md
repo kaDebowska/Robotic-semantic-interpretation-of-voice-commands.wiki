@@ -38,7 +38,7 @@
          * błędy podziału - system identyfikuje pojedynczą jednostkę mowy jako dwie lub więcej
          * błędy fuzji - kilka jednostek mowy jest rozpoznawanych jako jedna
        * błędy w wykrywaniu słów
-        * fałszywe odrzucenia
-        * fałszywe alarmy
+         * fałszywe odrzucenia
+         * fałszywe alarmy
 
 
