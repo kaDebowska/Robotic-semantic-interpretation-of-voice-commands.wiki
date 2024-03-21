@@ -14,3 +14,31 @@
   * konieczność dużej ilości danych treningowych, brak dopasowania do sekwencyjnego charakteru mowy
   * wykrywanie subtelnych różnic w zależności od akcentu, wieku, płci itp.
   
+ 2. J. Levis, R. Suvorov, *Automatic Speech Recognition*, *The Encyclopedia of Applied Linguistics*, Blackwell Publishing Ltd, 2013, [https://www.researchgate.net/profile/John-Levis/publication/261287458_Automatic_Speech_Recognition/links/5b52ae170f7e9b240ff51d22/Automatic-Speech-Recognition.pdf](https://www.researchgate.net/profile/John-Levis/publication/261287458_Automatic_Speech_Recognition/links/5b52ae170f7e9b240ff51d22/Automatic-Speech-Recognition.pdf)  
+
+    2.1. Trzy główne kategorie systemów rozpoznawania mowy:
+      * zależność od mówcy 
+        * systemy zależne od mówcy - system musi być trenowany dla każdego indywidualnego mówcy
+        * systemy niezależne od mówcy - dane treningowe zawierają próbki od różnych mówców
+        * systemy adaptacyjne - system początkowo jest niezależny od mówcy, a następnie stopniowo dostosowuje się do konkretnego użytkownika poprzez trening
+     * ciągłość mowy
+       * systemy rozpoznawania izolowanych słów
+       * systemy rozpoznawania połączonych słów - identyfikują słowa wypowiadane bez przerw pomiędzy nimi
+       * systemy rozpoznawania mowy ciągłej
+       * systemy wykrywania słów - wyodrębniają pojedyncze słowa i frazy z ciągłego strumienia mowy
+     * rozmiar słownika (mały/duży)
+
+     2.2. Trzy rodzaje błędów w rozpoznawaniu mowy:
+       * błędy w dyskretnym rozpoznawaniu mowy 
+         * błędy usuwania - system ignoruje wypowiedź ze względu na niewystarczającą głośność 
+         * błędy wstawiania - system postrzega hałas jako jednostki mowy
+         * błędy substytucji - system niepoprawnie identyfikuje wypowiedź
+         * błędy odrzucenia - system odrzuca słowo, np. z powodu braku w słowniku
+       * błędny w ciągłym rozpoznawaniu mowy 
+         * błędy podziału - system identyfikuje pojedynczą jednostkę mowy jako dwie lub więcej
+         * błędy fuzji - kilka jednostek mowy jest rozpoznawanych jako jedna
+       * błędy w wykrywaniu słów
+        * fałszywe odrzucenia
+        * fałszywe alarmy
+
+
