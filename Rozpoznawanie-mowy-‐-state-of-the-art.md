@@ -1,5 +1,4 @@
-1. W. Goddard, *Speech Recognition Algorithm*, &bdquo;IT Chronicles&rdquo;, 4.04.2022
-* [https://itchronicles.com/artificial-intelligence/speech-recognition-algorithms/](https://itchronicles.com/artificial-intelligence/speech-recognition-algorithms/)
+1. W. Goddard, *Speech Recognition Algorithm*, &bdquo;IT Chronicles&rdquo;, 4.04.2022, [https://itchronicles.com/artificial-intelligence/speech-recognition-algorithms/](https://itchronicles.com/artificial-intelligence/speech-recognition-algorithms/)
 * konwersja mowy z reprezentacji analogowej do cyfrowej (mikrofony)
 * wizualizacja dźwięku za pomocą spektrogramów (częstotliwość, intensywność, czas)
 * wyodrębnienie fonemów (najmniejszych cząstek znaczących w języku, odróżniających od siebie słowa)
