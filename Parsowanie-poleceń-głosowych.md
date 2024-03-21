@@ -12,5 +12,5 @@
 * Sztuczne sieci neuronowe
   * elastyczność, zmienność w czasie
   * konieczność dużej ilości danych treningowych, brak dopasowania do sekwencyjnego charakteru mowy
-  * wykrywanie subtelnych różnic na podstawie akcentu, wieku, płci itp.
+  * wykrywanie subtelnych różnic w zależności od akcentu, wieku, płci itp.
   
