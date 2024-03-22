@@ -3,7 +3,7 @@
 * wizualizacja dźwięku za pomocą spektrogramów (częstotliwość, intensywność, czas)
 * wyodrębnienie fonemów (najmniejszych cząstek znaczących w języku, odróżniających od siebie słowa)
 * Hidden Markov Model
-  * układanie fonemów we właściwej kolejności na podstawie prawdopodobieństwa
+  * rozpoznawanie mowy poprzez obliczanie prawdopodobieństwa sekwencji obserwacji
   * warstwa pierwsza (akustyczna) - przewidywanie prawdopodobieństwa fonemu w zależności od cech akustycznych (akcent, intonacja)
   * warstwa druga - prawdopodobieństwo wystąpienia fonemów po sobie w danym języku
   * warstwa trzecia - badanie prawdopodobieństwa wystąpienia po sobie określonych słów (relacje syntagmatyczne)
