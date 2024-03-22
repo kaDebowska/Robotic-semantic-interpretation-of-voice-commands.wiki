@@ -58,7 +58,7 @@
 
 4. [Audio Deep Learning Made Simple: Automatic Speech Recognition (ASR), How it Works](https://towardsdatascience.com/audio-deep-learning-made-simple-automatic-speech-recognition-asr-how-it-works-716cfce4c706)
 * Wstępne przetwarzanie danych - standaryzacja, usuwanie szumów
-* Mel Spectograms, MFCC (Mel Frequency Cepstral Coefficients) - w przypadku mowy ludzkiej
+* Mel Spectograms, MFCC (Mel Frequency Cepstral Coefficients)
 * Dwie najczęściej stosowane architektury uczenia głębokiego -  CNN (Convolutional Neural Network) plus RNN-based (Recurrent Neural Network) architecture that uses the CTC Loss algorithm to demarcate each character of the words in the speech, RNN-based sequence-to-sequence network that treats each ‘slice’ of the spectrogram as one element in a sequence.
 * CTC (Connectionist Temporal Classification) pozwala na uczenie się przyporządkowania sekwencji akustycznych do sekwencji znaków lub fonemów bez potrzeby wykonywania precyzyjnych odwzorowań między nimi.
 * Word Error Rate (WER) - (liczba słów zmienionych + usuniętych + dołożonych) / liczba słów w predykcji
