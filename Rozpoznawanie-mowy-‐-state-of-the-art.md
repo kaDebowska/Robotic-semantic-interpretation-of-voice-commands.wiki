@@ -39,5 +39,20 @@
        * błędy w wykrywaniu słów
          * fałszywe odrzucenia
          * fałszywe alarmy
+ 3. G. Karatas, *Speech Recognition: Everything You Need to Know in 2024*, &bdquo;AI Multiple Research&rdquo;, 2.01.2024, [https://research.aimultiple.com/speech-recognition/](https://research.aimultiple.com/speech-recognition/)
 
+    3.1. Komponenty rozpoznawania mowy
+      * przetwarzanie audio - usuwanie hałasu, szumu w celu poprawy jakości mowy
+      * ekstrakcja cech
+      * wartościowanie modelu językowego - nadawanie większej wagi określonym słowom i frazom, co zwiększa prawdopodobieństwo ich rozpoznania w kolejnych wypowiedziach
+      * modelowanie akustyczne - umożliwia uchwycenie i rozróżnienie jednostek fonetycznych w sygnale mowy
+      * etykietowanie mówców - umożliwia określenie tożsamości wielu mówców w nagraniu audio
+
+    3.2. Metody wykorzystywane w rozpoznawaniu mowy
+      * Ukryte modele Markowa (Hidden Markov Models) - modele statystyczne używane w tradycyjnych systemach rozpoznawania mowy. Wychwytują relacje pomiędzy cechami akustycznymi.
+      * Przetwarzanie języka naturalnego (Natural language processing) - umożliwia oszacowanie prawdopodobieństwa sekwencji słów w rozpoznawanej mowie, przekształcenie kolokwialnych wyrażeń i skrótów wypowiedzianych w języku mówionym na standardową formę pisemną oraz mapowanie jednostek fonetycznych uzyskanych z modeli akustycznych na odpowiadające im słowa w języku docelowym.
+     * Diaryzacja mówców (Speaker Diarization) - proces identyfikacji i przypisywania segmentów mowy do odpowiednich mówców
+     * Dynamiczne skalowanie czasu (Dynamic Time Warping) - wykorzystywane do określenia optymalnej odległości między elementami
+     * Głębokie sieci neuronowe (Deep neural networks)
+     * Klasyfikacja czasowa oparta na połączeniach (Connectionist Temporal Classification) - pozwala na odkrycie zależności między ramkami wejściowymi a etykietami wyjściowymi oraz ich wyrównanie.
 
