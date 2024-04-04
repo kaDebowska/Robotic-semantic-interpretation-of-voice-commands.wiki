@@ -12,3 +12,10 @@ Rozpoznawanie intencji polega na klasyfikacji danych wejściowych (pisanych lub 
 ### Trenowanie modelu
 1. Wybór odpowiedniego modelu do trenowania (np. BERT)
 2. Walidacja modelu na zbiorze testowym
+
+# BERT
+* Bidirectional Encoder Representations from Transformers
+* Technika pre-treningu NLP opracowana przez Google
+* Celem BERT jest trenowanie modelu językowego, który może zrozumieć kontekst tekstu, który nie ma oznaczonych etykiet lub kategorii
+* BERT analizuje tekst z obu stron, czyli zarówno z lewej, jak i z prawej strony każdego słowa lub tokenu
+* Szeroki zakres zastosowań (odpowiedzi na pytania, wnioskowanie językowe)
