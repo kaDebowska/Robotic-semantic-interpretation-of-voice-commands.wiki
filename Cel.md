@@ -10,4 +10,7 @@ Tutaj rozpiszmy cel projektu. Poniżej konkretny przykład.
 ![command](https://github.com/kaDebowska/Robotic-semantic-interpretation-of-voice-commands/assets/62252190/b1cbb4da-b5ce-40be-9416-1335fe99e63d)
 
 
+![command](https://github.com/kaDebowska/Robotic-semantic-interpretation-of-voice-commands/assets/62252190/91a4fa40-3cee-4079-a770-9717ed9a6748)
+
+
 ![grey_jacket drawio](https://github.com/kaDebowska/Robotic-semantic-interpretation-of-voice-commands/assets/106603954/8f680ed9-ceb7-4d72-9602-e7d7761babb0)
