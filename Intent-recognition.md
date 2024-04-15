@@ -13,7 +13,10 @@ Rozpoznawanie intencji polega na klasyfikacji danych wejściowych (pisanych lub 
 1. Wybór odpowiedniego modelu do trenowania (np. BERT)
 2. Walidacja modelu na zbiorze testowym
 
-# BERT
+# Nutan, *Step by Step Intent Recognition With BERT*
+
+[https://medium.com/@nutanbhogendrasharma/step-by-step-intent-recognition-with-bert-1473202b8597](https://medium.com/@nutanbhogendrasharma/step-by-step-intent-recognition-with-bert-1473202b8597)
+### Czym jest BERT?
 * Bidirectional Encoder Representations from Transformers
 * Technika pre-treningu NLP opracowana przez Google
 * Celem BERT jest trenowanie modelu językowego, który może zrozumieć kontekst tekstu, który nie ma oznaczonych etykiet lub kategorii
