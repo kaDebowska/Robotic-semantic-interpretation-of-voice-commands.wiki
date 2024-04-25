@@ -23,4 +23,6 @@ Rozpoznawanie intencji polega na klasyfikacji danych wejściowych (pisanych lub 
 * BERT analizuje tekst z obu stron, czyli zarówno z lewej, jak i z prawej strony każdego słowa lub tokenu
 * Szeroki zakres zastosowań (odpowiedzi na pytania, wnioskowanie językowe)
 
+# Repozytorium z implementacją BERT
+
 https://github.com/aifenaike/Intent-Recognition-Using-BERT/tree/main
