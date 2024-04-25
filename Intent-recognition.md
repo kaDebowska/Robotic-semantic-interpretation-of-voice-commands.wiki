@@ -22,3 +22,5 @@ Rozpoznawanie intencji polega na klasyfikacji danych wejściowych (pisanych lub 
 * Celem BERT jest trenowanie modelu językowego, który może zrozumieć kontekst tekstu, który nie ma oznaczonych etykiet lub kategorii
 * BERT analizuje tekst z obu stron, czyli zarówno z lewej, jak i z prawej strony każdego słowa lub tokenu
 * Szeroki zakres zastosowań (odpowiedzi na pytania, wnioskowanie językowe)
+
+https://github.com/aifenaike/Intent-Recognition-Using-BERT/tree/main
