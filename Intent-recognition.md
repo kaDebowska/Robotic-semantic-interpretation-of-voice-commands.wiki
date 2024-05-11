@@ -26,3 +26,6 @@ Rozpoznawanie intencji polega na klasyfikacji danych wejściowych (pisanych lub 
 # Repozytorium z implementacją BERT
 
 https://github.com/aifenaike/Intent-Recognition-Using-BERT/tree/main
+
+# GPSR Commands Dataset
+[https://github.com/ezishiri/gpsr-commands-dataset](https://github.com/ezishiri/gpsr-commands-dataset)
