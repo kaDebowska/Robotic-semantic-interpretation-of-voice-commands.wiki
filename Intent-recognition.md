@@ -29,3 +29,6 @@ https://github.com/aifenaike/Intent-Recognition-Using-BERT/tree/main
 
 # GPSR Commands Dataset
 [https://github.com/ezishiri/gpsr-commands-dataset](https://github.com/ezishiri/gpsr-commands-dataset)
+
+# GPSR Commands Generator
+[https://github.com/kyordhel/GPSRCmdGen?tab=readme-ov-file](https://github.com/kyordhel/GPSRCmdGen?tab=readme-ov-file)
