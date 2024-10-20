@@ -24,7 +24,7 @@
 - prompts verification on mini batches
 - feedback - how each prompt affects model accuracy
 - feedbacks aggregation, creating final prompt for each section, combine prompts for one final prompt 
-- uneja, G., Natarajan, N., Li, H., Jiao, J., & Sharma, A. (2024). *Task Facet Learning: A Structured Approach to Prompt Optimization*. Microsoft Research. [https://arxiv.org/html/2406.10504v1](https://arxiv.org/html/2406.10504v1)
+- Juneja, G., Natarajan, N., Li, H., Jiao, J., & Sharma, A. (2024). *Task Facet Learning: A Structured Approach to Prompt Optimization*. Microsoft Research. [https://arxiv.org/html/2406.10504v1](https://arxiv.org/html/2406.10504v1)
 
 ## Repository with papers about prompt optimization after 2022
 - [https://github.com/jxzhangjhu/Awesome-LLM-Prompt-Optimization](https://github.com/jxzhangjhu/Awesome-LLM-Prompt-Optimization)
