@@ -19,7 +19,7 @@
 
 ## UniPrompt
 - facets extraction and breaking prompt into sections
-- generating prompt for each section
+- task facets optimization (editing sections, deleting seclions, creating new sections)
 - data clasterization
 - prompts verification on mini batches
 - feedback - how each prompt affects model accuracy
